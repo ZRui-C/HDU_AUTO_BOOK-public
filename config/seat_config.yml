@@ -133,6 +133,30 @@
     - [43147, 43266]
 综合第一书库（十一楼）: *seat_f11
 
+绍兴三楼: &seat_sx_f3
+  title: 绍兴自科（三楼）
+  type: 绍兴校区
+  room_id: 1566
+  ranges:
+    - [63719, 63830]
+绍兴自科（三楼）: *seat_sx_f3
+
+绍兴四楼: &seat_sx_f4
+  title: 绍兴社科（四楼）
+  type: 绍兴校区
+  room_id: 1567
+  ranges:
+    - [63495, 63666]
+绍兴社科（四楼）: *seat_sx_f4
+
+绍兴五楼: &seat_sx_f5
+  title: 绍兴文学艺术（五楼）
+  type: 绍兴校区
+  room_id: 1568
+  ranges:
+    - [63243, 63386]
+绍兴文学艺术（五楼）: *seat_sx_f5
+
 自定义:
   begin: 0
   end: 0
